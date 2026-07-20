@@ -1,0 +1,6 @@
+{
+  "brand": "unknown",
+  "display_name": "Marca Desconhecida",
+  "description": "Sua marca ainda não está mapeada. Contribua adicionando um JSON em data/brands/",
+  "packages": []
+}

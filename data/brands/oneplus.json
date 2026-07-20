@@ -1,0 +1,127 @@
+{
+  "brand": "oneplus",
+  "display_name": "OnePlus",
+  "os_variants": ["OxygenOS"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.oneplus.brickmode",
+      "name": "OnePlus Zen Mode",
+      "description": "Modo Zen OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.opsports",
+      "name": "OnePlus Sports",
+      "description": "App de esportes OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.wallpaperresources",
+      "name": "OnePlus Wallpapers",
+      "description": "Wallpapers OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "net.oneplus.forums",
+      "name": "OnePlus Forums",
+      "description": "Fórum OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.gamespace",
+      "name": "Game Space",
+      "description": "Espaço de jogos OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.membership",
+      "name": "OnePlus Membership",
+      "description": "Membership OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.opbugreportlite",
+      "name": "OnePlus Bug Report",
+      "description": "Reporte de bugs",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.deskclock",
+      "name": "OnePlus Clock",
+      "description": "Relógio OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.calculator",
+      "name": "OnePlus Calculator",
+      "description": "Calculadora OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.filemanager",
+      "name": "OnePlus File Manager",
+      "description": "Gerenciador de arquivos OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.note",
+      "name": "OnePlus Notes",
+      "description": "App de notas OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.opsafe",
+      "name": "OnePlus Safe",
+      "description": "Cofre de arquivos OnePlus",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oneplus.gallery",
+      "name": "OnePlus Gallery",
+      "description": "Galeria OnePlus",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.oplus.stat",
+      "name": "OPlus Statistics",
+      "description": "Coleta de estatísticas",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.coloros.familyguard",
+      "name": "Family Guard",
+      "description": "Controle parental",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.market",
+      "name": "HeyTap Market",
+      "description": "Loja de apps HeyTap",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.browser",
+      "name": "HeyTap Browser",
+      "description": "Navegador HeyTap",
+      "category": "ads",
+      "severity": "safe"
+    }
+  ]
+}

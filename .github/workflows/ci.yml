@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ['3.8', '3.10', '3.12']
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v5
+      with:
+        python-version: ${{ matrix.python-version }}
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        pip install pytest
+
+    - name: Run tests
+      run: |
+        python -m pytest tests/ -v
+
+    - name: Validate JSON databases
+      run: |
+        python -c "
+        import json
+        from pathlib import Path
+        for f in Path('data').rglob('*.json'):
+            with open(f) as fh:
+                json.load(fh)
+            print(f'✓ {f}')
+        "
+
+    - name: Check --help works
+      run: python debloater.py --help
+
+    - name: Check --list-brands works
+      run: python debloater.py --list-brands

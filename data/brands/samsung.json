@@ -1,0 +1,295 @@
+{
+  "brand": "samsung",
+  "display_name": "Samsung",
+  "os_variants": ["One UI"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.samsung.android.mobileservice",
+      "name": "Samsung Mobile Services",
+      "description": "Serviço de coleta de dados Samsung",
+      "category": "tracking",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.samsung.android.rubin.app",
+      "name": "Samsung Customization Service",
+      "description": "Serviço de personalização (tracking)",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.bixby.agent",
+      "name": "Bixby Voice",
+      "description": "Assistente de voz Bixby",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.bixby.wakeup",
+      "name": "Bixby Wakeup",
+      "description": "Sistema de ativação por voz Bixby",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.bixbyvision.framework",
+      "name": "Bixby Vision",
+      "description": "Bixby Vision framework",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.app.spage",
+      "name": "Samsung Free/Bixby Home",
+      "description": "Página lateral Bixby/Samsung Free",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.game.gamehome",
+      "name": "Samsung Game Launcher",
+      "description": "Launcher de jogos Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.game.gametools",
+      "name": "Game Tools",
+      "description": "Ferramentas de jogos Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.game.gos",
+      "name": "Game Optimizing Service",
+      "description": "Serviço de otimização de jogos",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.ecomm.global",
+      "name": "Samsung Shop",
+      "description": "Loja online Samsung",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.app.tips",
+      "name": "Samsung Tips",
+      "description": "Dicas e tutoriais Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.oneconnect",
+      "name": "SmartThings",
+      "description": "Controle de smart home Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.svoiceime",
+      "name": "S Voice IME",
+      "description": "Método de entrada por voz",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.themestore",
+      "name": "Samsung Themes",
+      "description": "Loja de temas Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.aremoji",
+      "name": "AR Emoji",
+      "description": "Editor de AR Emoji",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.stickercenter",
+      "name": "Sticker Center",
+      "description": "Central de stickers",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.arzone",
+      "name": "AR Zone",
+      "description": "Zona AR Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.kidsinstaller",
+      "name": "Samsung Kids",
+      "description": "Modo infantil Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.app.reminder",
+      "name": "Samsung Reminder",
+      "description": "App de lembretes Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.calendar",
+      "name": "Samsung Calendar",
+      "description": "Calendário Samsung (use Google Calendar)",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.email.provider",
+      "name": "Samsung Email",
+      "description": "Cliente de email Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.sec.android.app.samsungapps",
+      "name": "Galaxy Store",
+      "description": "Loja de apps Samsung",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.samsungpass",
+      "name": "Samsung Pass",
+      "description": "Gerenciador de senhas Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.samsungpassautofill",
+      "name": "Samsung Pass Autofill",
+      "description": "Autofill Samsung Pass",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.spay",
+      "name": "Samsung Pay",
+      "description": "Pagamentos Samsung",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.samsung.android.spayfw",
+      "name": "Samsung Pay Framework",
+      "description": "Framework Samsung Pay",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.samsung.android.beaconmanager",
+      "name": "Beacon Manager",
+      "description": "Gerenciador de beacons (tracking)",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.privateshare",
+      "name": "Private Share",
+      "description": "Compartilhamento privado Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.messaging",
+      "name": "Samsung Messages",
+      "description": "App de mensagens Samsung",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.samsung.android.dressroom",
+      "name": "Dressroom",
+      "description": "Editor de perfil AR",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.dqagent",
+      "name": "DQ Agent",
+      "description": "Agente de diagnóstico Samsung",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.easysetup",
+      "name": "Easy Setup",
+      "description": "Configuração fácil Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.smartswitchassistant",
+      "name": "Smart Switch",
+      "description": "Assistente de migração de dados",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.forest",
+      "name": "Digital Wellbeing Samsung",
+      "description": "Bem-estar digital Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.app.watchmanager",
+      "name": "Galaxy Wearable",
+      "description": "App para smartwatches Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.voc",
+      "name": "Samsung Members",
+      "description": "App de comunidade Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.app.notes",
+      "name": "Samsung Notes",
+      "description": "App de notas Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.samsung.android.scloud",
+      "name": "Samsung Cloud",
+      "description": "Backup em cloud Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.sec.android.app.sbrowser",
+      "name": "Samsung Internet",
+      "description": "Navegador Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.sec.android.mimage.photoretouching",
+      "name": "Photo Editor",
+      "description": "Editor de fotos Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.sec.android.app.myfiles",
+      "name": "My Files",
+      "description": "Gerenciador de arquivos Samsung",
+      "category": "bloatware",
+      "severity": "safe"
+    }
+  ]
+}

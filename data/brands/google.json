@@ -1,0 +1,92 @@
+{
+  "brand": "google",
+  "display_name": "Google Pixel",
+  "os_variants": ["Stock Android"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.google.android.apps.turbo",
+      "name": "Device Health Services",
+      "description": "Serviços de saúde do dispositivo (tracking)",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.tachyon",
+      "name": "Google Duo/Meet",
+      "description": "Videochamadas Google",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.subscriptions.red",
+      "name": "Google One",
+      "description": "Assinatura Google One",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.messaging",
+      "name": "Google Messages",
+      "description": "App de mensagens Google",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.google.android.apps.photos",
+      "name": "Google Photos",
+      "description": "App de fotos Google",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.google.android.videos",
+      "name": "Google TV",
+      "description": "Google TV/Play Filmes",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.wellbeing",
+      "name": "Digital Wellbeing",
+      "description": "Bem-estar digital",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.walletnfcrel",
+      "name": "Google Wallet",
+      "description": "Carteira Google",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.dreamliner",
+      "name": "Pixel Stand",
+      "description": "Suporte para Pixel Stand",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.googlequicksearchbox",
+      "name": "Google Search",
+      "description": "Google Search widget",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.google.ar.core",
+      "name": "ARCore",
+      "description": "Google AR Core",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.projection.gearhead",
+      "name": "Android Auto",
+      "description": "Android Auto",
+      "category": "bloatware",
+      "severity": "safe"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "brand": "motorola",
+  "display_name": "Motorola / Lenovo",
+  "os_variants": ["My UX", "Stock Android"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.motorola.motocit",
+      "name": "Motorola CIT",
+      "description": "Ferramenta de diagnóstico Motorola",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.demo",
+      "name": "Motorola Demo",
+      "description": "Demonstração Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.help",
+      "name": "Moto Help",
+      "description": "Ajuda Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.hiddenmenuapp",
+      "name": "Hidden Menu",
+      "description": "Menu oculto Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.motocare",
+      "name": "Motorola Care",
+      "description": "Suporte e care Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.motosignature.app",
+      "name": "Moto Signature",
+      "description": "Assinatura Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.mya",
+      "name": "Motorola Assistant",
+      "description": "Assistente Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.omadm.service",
+      "name": "OMA DM Service",
+      "description": "Serviço OMA Device Management (tracking)",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.lenovo.lsf.user",
+      "name": "Lenovo Service Framework",
+      "description": "Framework de serviços Lenovo",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.launcher3",
+      "name": "Moto Launcher",
+      "description": "Launcher Motorola (use outro)",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.motorola.moto",
+      "name": "Moto App",
+      "description": "App principal Motorola (gestos)",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.audiomonitor",
+      "name": "Audio Monitor",
+      "description": "Monitor de áudio Motorola",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.contextaware",
+      "name": "Context Aware",
+      "description": "Contexto Aware (tracking)",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.timeweatherwidget",
+      "name": "Time Weather Widget",
+      "description": "Widget de clima Motorola",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.appdirectedsmsproxy",
+      "name": "App-Directed SMS Proxy",
+      "description": "Proxy SMS direcionado",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.gamesubscription",
+      "name": "Games Subscription",
+      "description": "Assinatura de jogos Motorola",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.motohelperservice",
+      "name": "Moto Helper Service",
+      "description": "Serviço de ajuda Moto",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.ccc.notification",
+      "name": "Motorola CCC Notification",
+      "description": "Notificações CCC",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.motorola.ccc.ota",
+      "name": "Motorola CCC OTA",
+      "description": "Sistema OTA Motorola",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.motorola.motodisplay",
+      "name": "Moto Display",
+      "description": "Display sempre ativo Moto",
+      "category": "bloatware",
+      "severity": "safe"
+    }
+  ]
+}

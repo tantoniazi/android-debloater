@@ -1,0 +1,113 @@
+{
+  "brand": "oppo",
+  "display_name": "Oppo",
+  "os_variants": ["ColorOS"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.heytap.market",
+      "name": "App Market (HeyTap)",
+      "description": "Loja de apps com anúncios",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.browser",
+      "name": "HeyTap Browser",
+      "description": "Navegador HeyTap com ads",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.mcs",
+      "name": "HeyTap MCS",
+      "description": "Serviço de push messages",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.pictorial",
+      "name": "HeyTap Pictorial",
+      "description": "Lock screen com anúncios",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.themestore",
+      "name": "HeyTap Theme Store",
+      "description": "Loja de temas",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.speechassist",
+      "name": "Speech Assistant",
+      "description": "Assistente de voz",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.heytap.cloud",
+      "name": "HeyTap Cloud",
+      "description": "Cloud storage",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.coloros.familyguard",
+      "name": "Family Guard",
+      "description": "Controle parental",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.coloros.smartsidebar",
+      "name": "Smart Sidebar",
+      "description": "Barra lateral inteligente",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.coloros.gallery3d",
+      "name": "ColorOS Gallery",
+      "description": "Galeria ColorOS",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.oppo.usercenter",
+      "name": "Oppo User Center",
+      "description": "Centro do usuário Oppo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oppo.music",
+      "name": "Oppo Music",
+      "description": "App de música Oppo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oppo.reader",
+      "name": "Oppo Reader",
+      "description": "Leitor Oppo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.opos.cs",
+      "name": "OPOS Statistics",
+      "description": "Serviço de estatísticas Oppo",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.oplus.stat",
+      "name": "OPlus Statistics",
+      "description": "Coleta de dados OPlus",
+      "category": "tracking",
+      "severity": "safe"
+    }
+  ]
+}

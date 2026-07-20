@@ -1,0 +1,323 @@
+{
+  "brand": "xiaomi",
+  "display_name": "Xiaomi / Redmi / Poco",
+  "os_variants": ["MIUI", "HyperOS"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.miui.msa.global",
+      "name": "MSA (Mi Service Ads)",
+      "description": "Serviço PRINCIPAL de anúncios MIUI - remover elimina 80% dos ads",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.systemAdSolution",
+      "name": "System Ad Solution",
+      "description": "Solução de anúncios do sistema",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.analytics",
+      "name": "MIUI Analytics",
+      "description": "Coleta e envia analytics/telemetria",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.daemon",
+      "name": "MIUI Daemon",
+      "description": "Daemon de anúncios em background",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.metoknlp",
+      "name": "Xiaomi Location Provider",
+      "description": "Provedor de localização (tracking)",
+      "category": "tracking",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.xiaomi.mipush",
+      "name": "Mi Push Service",
+      "description": "Serviço de notificações push com ads",
+      "category": "ads",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.xiaomi.mipicks",
+      "name": "GetApps (Mi Picks)",
+      "description": "Loja de apps alternativa com anúncios agressivos",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.contentextension",
+      "name": "Content Extension",
+      "description": "Extensão que injeta anúncios em apps",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.mfashiongallery.emag",
+      "name": "Glance for Mi",
+      "description": "Anúncios e conteúdo na tela de bloqueio",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.mi.globalbrowser",
+      "name": "Mi Browser",
+      "description": "Navegador Xiaomi (com muitos ads)",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.player",
+      "name": "Mi Music",
+      "description": "Reprodutor de música com anúncios",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.video",
+      "name": "Mi Video",
+      "description": "Reprodutor de vídeo com anúncios",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.videoplayer",
+      "name": "Mi Video Player",
+      "description": "Player de vídeo Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.hybrid",
+      "name": "MIUI Hybrid",
+      "description": "Quick Apps (com anúncios)",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.hybrid.accessory",
+      "name": "MIUI Hybrid Accessory",
+      "description": "Acessório de Quick Apps",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.contentcenter",
+      "name": "Content Center",
+      "description": "Centro de conteúdo (recomendações/ads)",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.newmidrive",
+      "name": "Mi Drive",
+      "description": "Cloud storage Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.miservice",
+      "name": "Mi Service",
+      "description": "Serviço de suporte Mi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.weather2",
+      "name": "MIUI Weather",
+      "description": "App de clima MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.backup",
+      "name": "MIUI Backup",
+      "description": "Sistema de backup MIUI",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.miui.wmsvc",
+      "name": "MIUI Service",
+      "description": "Serviço genérico MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.joyose",
+      "name": "Xiaomi Joyose",
+      "description": "Serviço de análise de jogos",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.scanner",
+      "name": "Xiaomi Scanner",
+      "description": "Scanner de QR code (nativo Android substitui)",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.calendar",
+      "name": "Xiaomi Calendar",
+      "description": "Calendário Xiaomi (Google Calendar é melhor)",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.notes",
+      "name": "MIUI Notes",
+      "description": "App de notas MIUI (com ads)",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.xmsfkeeper",
+      "name": "Xiaomi MSF Keeper",
+      "description": "Keeper de serviços Mi",
+      "category": "tracking",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.mi_connect_service",
+      "name": "Mi Connect Service",
+      "description": "Conexão entre dispositivos Mi",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.xiaomi.simactivate.service",
+      "name": "SIM Activate Service",
+      "description": "Ativação de SIM Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.aiasst.vision",
+      "name": "AI Assistant Vision",
+      "description": "Assistente AI visual Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.personalassistant",
+      "name": "Personal Assistant",
+      "description": "Assistente pessoal MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.voiceassist",
+      "name": "Voice Assistant",
+      "description": "Assistente de voz MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.smarttravel",
+      "name": "Smart Travel",
+      "description": "Viagem inteligente",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.bugreport",
+      "name": "MIUI Bug Report",
+      "description": "Ferramenta de reporte de bugs",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.mishare.connectivity",
+      "name": "Mi Share",
+      "description": "Compartilhamento entre dispositivos Mi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.yellowpage",
+      "name": "Yellow Pages",
+      "description": "Páginas amarelas MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.mi.android.globalFileexplorer",
+      "name": "Mi File Explorer",
+      "description": "Explorador de arquivos Xiaomi (com ads)",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.glgm",
+      "name": "Xiaomi Game Center",
+      "description": "Centro de jogos Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.mi.globallayout",
+      "name": "Global Layout",
+      "description": "Layout global Xiaomi",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.smarttravel",
+      "name": "MIUI Smart Travel",
+      "description": "Viagem inteligente MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.smarthome",
+      "name": "Mi Home",
+      "description": "Controle de dispositivos Mi Home",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.midrop",
+      "name": "MiDrop / ShareMe",
+      "description": "App de compartilhamento",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.videoplayer",
+      "name": "MIUI Video Player",
+      "description": "Player de vídeo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.gallery.editor.photo",
+      "name": "Photo Editor",
+      "description": "Editor de fotos MIUI",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.xiaomi.oga",
+      "name": "OGA",
+      "description": "Xiaomi Ola Games",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.miui.audiomonitor",
+      "name": "Audio Monitor",
+      "description": "Monitor de áudio",
+      "category": "tracking",
+      "severity": "safe"
+    }
+  ]
+}

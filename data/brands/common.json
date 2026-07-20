@@ -1,0 +1,281 @@
+{
+  "brand": "common",
+  "display_name": "Comum a Todas as Marcas",
+  "description": "Bloatware pré-instalado independentemente da marca (Google, Facebook, Microsoft, etc.)",
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.facebook.system",
+      "name": "Facebook System",
+      "description": "Serviços do Facebook (App Manager)",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.facebook.appmanager",
+      "name": "Facebook App Manager",
+      "description": "Gerenciador de apps Facebook",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.facebook.services",
+      "name": "Facebook Services",
+      "description": "Serviços Facebook em background",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.facebook.katana",
+      "name": "Facebook",
+      "description": "App do Facebook",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.instagram.android",
+      "name": "Instagram",
+      "description": "App do Instagram",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.whatsapp",
+      "name": "WhatsApp",
+      "description": "WhatsApp Messenger",
+      "category": "thirdparty",
+      "severity": "risky"
+    },
+    {
+      "id": "com.netflix.mediaclient",
+      "name": "Netflix",
+      "description": "App Netflix pré-instalado",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.netflix.partner.activation",
+      "name": "Netflix Activation",
+      "description": "Ativação Netflix",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.spotify.music",
+      "name": "Spotify",
+      "description": "Spotify pré-instalado",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.linkedin.android",
+      "name": "LinkedIn",
+      "description": "App LinkedIn",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.microsoft.office.outlook",
+      "name": "Microsoft Outlook",
+      "description": "Cliente de email Outlook",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.microsoft.skydrive",
+      "name": "OneDrive",
+      "description": "Cloud storage Microsoft",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.microsoft.office.officehubrow",
+      "name": "Microsoft Office",
+      "description": "Suite Office móvel",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.microsoft.appmanager",
+      "name": "Microsoft Your Phone",
+      "description": "Link para Windows",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.amazon.mShop.android.shopping",
+      "name": "Amazon Shopping",
+      "description": "App de compras Amazon",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.amazon.avod.thirdpartyclient",
+      "name": "Amazon Prime Video",
+      "description": "Prime Video pré-instalado",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.amazon.kindle",
+      "name": "Amazon Kindle",
+      "description": "Leitor Kindle",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.opera.browser",
+      "name": "Opera Browser",
+      "description": "Navegador Opera",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.opera.preload",
+      "name": "Opera Preload",
+      "description": "Opera Preload",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.alibaba.aliexpresshd",
+      "name": "AliExpress",
+      "description": "App de compras AliExpress",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.alibaba.android.rimet",
+      "name": "DingTalk",
+      "description": "Comunicação corporativa",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.ss.android.ugc.trill",
+      "name": "TikTok (Trill)",
+      "description": "TikTok variant",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.zhiliaoapp.musically",
+      "name": "TikTok",
+      "description": "App TikTok",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.snapchat.android",
+      "name": "Snapchat",
+      "description": "Snapchat pré-instalado",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.sohu.inputmethod.sogou",
+      "name": "Sogou Input",
+      "description": "Método de entrada Sogou",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.baidu.searchbox",
+      "name": "Baidu Search",
+      "description": "Busca Baidu",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.tencent.qqmusic",
+      "name": "QQ Music",
+      "description": "Música QQ Tencent",
+      "category": "thirdparty",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.docs",
+      "name": "Google Drive/Docs",
+      "description": "Google Drive/Docs",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.docs.editors.docs",
+      "name": "Google Docs Editor",
+      "description": "Editor Google Docs",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.docs.editors.sheets",
+      "name": "Google Sheets Editor",
+      "description": "Editor Google Sheets",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.docs.editors.slides",
+      "name": "Google Slides Editor",
+      "description": "Editor Google Slides",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.youtube",
+      "name": "YouTube",
+      "description": "App YouTube (você pode usar via navegador)",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.youtube.music",
+      "name": "YouTube Music",
+      "description": "YouTube Music",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.magazines",
+      "name": "Google News",
+      "description": "App Google News",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.books",
+      "name": "Google Play Books",
+      "description": "Livros Google Play",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.mediashell",
+      "name": "Google Cast/Play Filmes",
+      "description": "Cast e Play Filmes",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.listening",
+      "name": "Google Podcasts",
+      "description": "App Google Podcasts",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.keep",
+      "name": "Google Keep",
+      "description": "App Google Keep",
+      "category": "google",
+      "severity": "safe"
+    },
+    {
+      "id": "com.google.android.apps.maps",
+      "name": "Google Maps",
+      "description": "Google Maps (CUIDADO se usa navegação)",
+      "category": "google",
+      "severity": "risky"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "brand": "vivo",
+  "display_name": "Vivo / iQOO",
+  "os_variants": ["FuntouchOS", "OriginOS"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.vivo.appstore",
+      "name": "Vivo AppStore",
+      "description": "Loja de apps Vivo com ads",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.browser",
+      "name": "Vivo Browser",
+      "description": "Navegador Vivo com ads",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.pushservice",
+      "name": "Vivo Push Service",
+      "description": "Serviço de notificações push",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.abe",
+      "name": "Vivo Ad Broker",
+      "description": "Broker de anúncios Vivo",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.assistant",
+      "name": "Vivo Assistant",
+      "description": "Assistente inteligente Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.gallery",
+      "name": "Vivo Gallery",
+      "description": "Galeria Vivo",
+      "category": "bloatware",
+      "severity": "risky"
+    },
+    {
+      "id": "com.vivo.easyshare",
+      "name": "Vivo EasyShare",
+      "description": "Compartilhamento fácil Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.magazine",
+      "name": "Vivo Magazine",
+      "description": "Revista Vivo (lock screen ads)",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.game",
+      "name": "Vivo Game Center",
+      "description": "Centro de jogos Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.wallet",
+      "name": "Vivo Wallet",
+      "description": "Carteira Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.hybrid",
+      "name": "Vivo Hybrid",
+      "description": "Quick Apps Vivo",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.iqoo.secure",
+      "name": "iQOO Secure",
+      "description": "Segurança iQOO",
+      "category": "bloatware",
+      "severity": "moderate"
+    },
+    {
+      "id": "com.vivo.cloud.disk",
+      "name": "Vivo Cloud",
+      "description": "Cloud storage Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.share",
+      "name": "Vivo Share",
+      "description": "Compartilhamento Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.smartshot",
+      "name": "Vivo Smart Shot",
+      "description": "Screenshot inteligente",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.upnpserver",
+      "name": "Vivo UPnP Server",
+      "description": "Servidor UPnP Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.vivo.floatingball",
+      "name": "Vivo Floating Ball",
+      "description": "Bola flutuante Vivo",
+      "category": "bloatware",
+      "severity": "safe"
+    }
+  ]
+}

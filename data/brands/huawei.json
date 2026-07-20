@@ -1,0 +1,120 @@
+{
+  "brand": "huawei",
+  "display_name": "Huawei / Honor",
+  "os_variants": ["EMUI", "HarmonyOS", "MagicOS"],
+  "last_updated": "2026-01",
+  "packages": [
+    {
+      "id": "com.huawei.appmarket",
+      "name": "Huawei AppGallery",
+      "description": "Loja de apps Huawei",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.browser",
+      "name": "Huawei Browser",
+      "description": "Navegador Huawei",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.hwsearch",
+      "name": "Petal Search",
+      "description": "Motor de busca Huawei",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.hicard",
+      "name": "HiCard",
+      "description": "Sistema de cards Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.himovie.overseas",
+      "name": "Huawei Video",
+      "description": "App de vídeo Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.music",
+      "name": "Huawei Music",
+      "description": "App de música Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.hiwallet",
+      "name": "Huawei Wallet",
+      "description": "Carteira Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.health",
+      "name": "Huawei Health",
+      "description": "App de saúde Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.hidisk",
+      "name": "Huawei File Manager",
+      "description": "Gerenciador de arquivos Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.email",
+      "name": "Huawei Email",
+      "description": "Cliente de email Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.tips",
+      "name": "Huawei Tips",
+      "description": "Dicas Huawei",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.parentcontrol",
+      "name": "Parent Control",
+      "description": "Controle parental",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.hicloud.android.clone",
+      "name": "Huawei Clone",
+      "description": "Clone de dispositivos",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.huawei.gameassistant",
+      "name": "Game Assistant",
+      "description": "Assistente de jogos",
+      "category": "bloatware",
+      "severity": "safe"
+    },
+    {
+      "id": "com.hihonor.appmarket",
+      "name": "Honor AppMarket",
+      "description": "Loja de apps Honor",
+      "category": "ads",
+      "severity": "safe"
+    },
+    {
+      "id": "com.hihonor.assistant",
+      "name": "Honor Assistant",
+      "description": "Assistente Honor",
+      "category": "bloatware",
+      "severity": "safe"
+    }
+  ]
+}
